@@ -345,7 +345,7 @@
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       color: var(--text-main);
-      font-size: 0.78rem;
+      font-size: max(16px, 1rem); /* iOS zooms the page on focus under 16px */
       padding: 6px 10px;
       border-radius: var(--radius-sm);
       outline: none;
